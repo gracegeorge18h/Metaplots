@@ -9,6 +9,10 @@ requirements = []
 path = 'contracts/Metaplots.clar'
 clarity_version = 3
 epoch = 3.1
+[contracts.PlotNeighborhoods]
+path = 'contracts/PlotNeighborhoods.clar'
+clarity_version = 3
+epoch = 3.1
 [repl.analysis]
 passes = ['check_checker']
 
